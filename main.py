@@ -2,7 +2,7 @@ class car():
     def __init__(self, model, horsepower):
         self.model = model
         self.horsepower = horsepower
-        print(self)
+        print("New car:", self.model + " (" + str(self.horsepower) + " horsepower)")
     def __add__(self, other):
         return self
     def __lt__(self, other):
